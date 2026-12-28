@@ -1,31 +1,34 @@
-AWS Three-Tier Web Application
+# AWS Three-Tier Web Application (Conceptual)
 
-Project Overview
+## Goal
+Demonstrate a common three-tier design separating presentation, application, and data layers.
 
-This project demonstrates a scalable and secure three-tier web application architecture using AWS services.
+## Architecture
+```mermaid
+flowchart TD
+  U[Users] --> W[Web / Presentation Tier]
+  W --> A[Application Tier]
+  A --> D[(Relational Database)]
+  subgraph VPC
+    W
+    A
+    D
+  end
+```
 
-Architecture
+## AWS services represented
+- Amazon VPC and public/private subnet concepts
+- EC2 compute tier
+- Security groups and network boundaries
+- Amazon RDS database tier
 
-- Presentation Layer: Web interface
-- Application Layer: EC2 application servers
-- Database Layer: Amazon RDS
+## Repository contents
+- `architecture/`: Mermaid architecture diagram
+- `terraform/`: illustrative Terraform starter configuration
+- `docs/`: design notes and validation checklist
 
-AWS Services
+## Validation
+Review the Terraform configuration, run `terraform fmt -check`, then `terraform init` and `terraform validate` in an appropriately configured Terraform environment. These steps do not deploy resources. Do not apply the configuration without a separate security, networking, and cost review.
 
-- Amazon VPC
-- Amazon EC2
-- Amazon RDS
-- Security Groups
-- Terraform
-
-Project Structure
-
-- "architecture/" – Architecture diagrams
-- "terraform/" – Infrastructure as Code
-- "docs/" – Design and implementation documentation
-
-Objective
-
-Demonstrate cloud architecture design principles, network segmentation, security, scalability, and infrastructure automation.
-
-Note: This is a conceptual portfolio project. It has not been deployed to a live AWS environment.
+## Status
+Conceptual demonstration; not deployed to AWS.
