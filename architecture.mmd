@@ -1,0 +1,11 @@
+flowchart TD
+  U[Users] --> ALB[Load Balancer]
+  ALB --> WEB[Web Tier - EC2]
+  WEB --> APP[Application Tier - EC2]
+  APP --> DB[(Amazon RDS)]
+  subgraph VPC
+    ALB
+    WEB
+    APP
+    DB
+  end
