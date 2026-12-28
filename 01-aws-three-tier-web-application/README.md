@@ -1,4 +1,4 @@
-# AWS Three-Tier Web Application (Conceptual)
+# AWS Three-Tier Web Application
 
 ## Goal
 Demonstrate a common three-tier design separating presentation, application, and data layers.
