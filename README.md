@@ -104,10 +104,13 @@ Version Control| Git, GitHub
 📁 Repository Structure
 
 aws_projects/
+
 │
 ├── 01-aws-three-tier-web-application/
+
 │
 ├── 02-aws-serverless-data-pipeline/
+
 │
 └── 03-aws-security-cost-governance/
 
